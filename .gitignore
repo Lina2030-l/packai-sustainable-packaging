@@ -1,0 +1,16 @@
+keys.env
+*.env
+access_token
+kaggle.json
+*.pt
+*.npz
+*.npy
+*.parquet
+*.zip
+*.tar
+checkpoint*
+images/
+node_modules/
+dist/
+__pycache__/
+.ipynb_checkpoints/
